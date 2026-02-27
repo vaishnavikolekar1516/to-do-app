@@ -1,0 +1,65 @@
+/* Smooth theme transitions */
+.to-do-list {
+  transition: background 1s ease-in-out, color .5s ease;
+}
+
+/* Animated gradient motion */
+.animated-gradient {
+  background-size: 300% 300%;
+  animation: gradientMove 6s infinite alternate ease-in-out;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* LIGHT */
+.theme-light {
+  background: linear-gradient(45deg, #ffffff, #f3f4f6, #e9efff);
+  color: #111;
+}
+
+/* DARK */
+.theme-dark {
+  background: linear-gradient(45deg, #0f0f0f, #1c1c1c, #2b2b2b);
+  color: #fff;
+}
+
+/* FOREST */
+.theme-forest {
+  background: linear-gradient(45deg, #0b3d2e, #2e8b57, #3cb371);
+  color: #fff;
+}
+
+/* OCEAN */
+.theme-ocean {
+  background: linear-gradient(45deg, #002f4b, #005f73, #00b4d8);
+  color: #fff;
+}
+
+/* SUNSET */
+.theme-sunset {
+  background: linear-gradient(45deg, #ff5f6d, #ffc371, #ff9a9e);
+  color: #111;
+}
+
+/* LAVENDER */
+.theme-lavender {
+  background: linear-gradient(45deg, #9d4edd, #c77dff, #e0aaff);
+  color: #111;
+}
+
+/* WHATSAPP STYLE */
+.theme-whatsapp {
+  background: linear-gradient(45deg, #075e54, #128c7e, #25d366);
+  color: #fff;
+}
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
